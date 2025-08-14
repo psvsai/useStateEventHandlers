@@ -1,0 +1,111 @@
+.app-con{
+    background-color: Colors;
+}
+
+.bg-red{
+    background-color: red;
+}
+
+.bg-blue{
+    background-color: blue;
+}
+
+.bg-green{
+    background-color: green;
+}
+
+.container{
+    min-height: 100vh;
+    padding: 20px;
+}
+.header_con{
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid black;
+    border-radius: 0.3rem;
+}
+
+.list ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.list ul li{
+    margin: 1rem 2rem ;
+    cursor: pointer;
+}
+
+
+.inputs{
+    margin-top: 2rem ;
+    margin-right: 10rem;
+}
+
+
+
+.search_con{
+    background-color: burlywood;
+    color: black;
+    width: auto;
+    height: 4rem;
+}
+
+.search_con input{
+    margin: 0.3rem;
+    padding: 0.1rem 4rem;
+    width: 10rem;
+    align-content: right;
+    border: 1px solid white;
+    border-radius: 4px ;
+    cursor: pointer;
+}
+
+.search_con input:hover{
+    border: 1px solid black;
+}
+
+.search_con button{
+    background-color: cadetblue;
+    color: white;
+    font-style: italic;
+    border-radius: 0.2rem;
+    cursor: pointer;
+}
+
+.search_con button:hover{
+    background-color: rosybrown;
+    color: black;
+    border: 1px solid white;
+}
+
+.click_container{
+    background-color: cornsilk;
+    color: black;
+    width: auto;
+    height: auto;
+}
+
+.click_container img{
+    margin: 20px 10px 0px 20px;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.button_con{
+    margin: 1rem 3.4rem;
+    display: flex;
+}
+
+.button_con p{
+    height: 1.5rem;
+    color:black;
+    margin: 0.9rem;
+}
+
+.button_con button{
+    height: 1.5rem;
+    margin-top: 0.7rem;
+    /* justify-content: space-between; */
+}

@@ -1,0 +1,27 @@
+{
+  "name": "usestateparcel",
+  "version": "1.0.0",
+  "description": "usestate using with onCLick and onChnag",
+  "scripts": {
+    "start":"parcel index.html",
+    "build" : "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psvsai/useStateEventHandlers.git"
+  },
+  "author": "psvsai",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/psvsai/useStateEventHandlers/issues"
+  },
+  "homepage": "https://github.com/psvsai/useStateEventHandlers#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
